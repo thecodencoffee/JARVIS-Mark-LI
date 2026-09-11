@@ -202,6 +202,4 @@ Please do not submit API keys, private certificates, personal data, generated `.
 
 | Platform | Link |
 | --- | --- |
-| YouTube | [@FatihMakes](https://www.youtube.com/@FatihMakes) |
-| Instagram | [@fatihmakes](https://www.instagram.com/fatihmakes) |
 | Discord | [JARVIS Plugin Community](https://discord.gg/6ANGxWGaBk) |
